@@ -1,0 +1,27 @@
+# Virtual environment - never commit this, it's huge and machine-specific
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset images inside Model Training subfolders - excluded per request
+# (keeps the code, excludes the actual photos)
+Model Training/*/*.jpg
+Model Training/*/*.jpeg
+Model Training/*/*.JPG
+Model Training/*/*.JPEG
+Model Training/*/*.png
+Model Training/*/*.PNG
+Model Training/*/*.heic
+Model Training/*/*.HEIC
+Model Training/*/*.heif
+Model Training/*/*.HEIF
+
+# Webcam captures - also image files, same reasoning
+webcam_captures/
+
+# Large trained model artifacts - optional, uncomment if you don't want
+# these in the repo either (model.tflite is usually small enough to keep,
+# but the .keras checkpoints from training can be much larger)
+# output/*.keras

@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+cat_whiskers       0.92      0.97      0.95       439
+ lemon_basil       0.98      0.94      0.96       419
+ mojito_mint       0.99      0.99      0.99       540
+     unknown       0.98      0.97      0.97       540
+
+    accuracy                           0.97      1938
+   macro avg       0.97      0.97      0.97      1938
+weighted avg       0.97      0.97      0.97      1938
